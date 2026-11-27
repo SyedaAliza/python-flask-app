@@ -1,0 +1,2 @@
+# Python packages required for this app
+flask

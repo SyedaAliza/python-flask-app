@@ -1,0 +1,13 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore local virtual environments
+venv/
+.venv/
+
+# Ignore Git and environment files
+.git/
+.gitignore
+.env
